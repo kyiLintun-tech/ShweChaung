@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:fitsSystemWindows="true">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:title="@string/dashboard"
+            android:icon="@drawable/outline_dashboard_32"/>
+        <item
+            android:id="@+id/nav_invoice"
+            android:title="@string/invoice"
+            android:icon="@drawable/dollar_invoice_file_icon_256332" />
+        <item
+            android:id="@+id/nav_record"
+            android:title="@string/record"
+            android:icon="@drawable/information_record_file_document_icon_262578" />
+    </group>
+
+    <item android:title="@string/language_selection">
+        <menu>
+            <item
+                android:id="@+id/lang_english"
+                android:title="@string/english"
+                android:icon="@drawable/unitedstates_flags_flag_8833"/>
+            <item
+                android:id="@+id/lang_myanmar"
+                android:title="@string/myanmar"
+                android:icon="@drawable/myanmar_flags_flag_8921"/>
+        </menu>
+    </item>
+
+    <item android:title="@string/system">
+        <menu>
+            <item
+                android:id="@+id/nav_setting"
+                android:title="@string/setting"
+                android:icon="@drawable/setting" />
+            <item
+                android:id="@+id/nav_user"
+                android:title="@string/user"
+                android:icon="@drawable/person" />
+
+            <item
+                android:id="@+id/nav_logout"
+                android:title="@string/logout"
+                android:icon="@drawable/logout"/>
+        </menu>
+    </item>
+
+</menu>
